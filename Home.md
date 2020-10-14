@@ -3,7 +3,9 @@
 Welcome to the Wiki for the final project of the Angular course provided by Coding A Vision.
 ---
 ## Table of Contents
+- [Team Group Definition](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Team)
 - [Application Site Map](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Site-Map)  
+- [Identifying user roles](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Home/_edit#identifying-user-roles)
 
 ---
 
