@@ -30,8 +30,8 @@ _**Blue Group Leader**_: *Giulia Reas*
 | RED GROUP                | BLUE GROUP             |
 | ------------------------ | ---------------------- |
 | Vincenzo La Mantia       | Ludovico Zitelli       |
-| Cosimo Nigrelli          | Stefano Rizzo          |
-| Carmelo Bastillo         | Giulia Reas            |
+| **Cosimo Nigrelli**      | Stefano Rizzo          |
+| Carmelo Bastillo         | **Giulia Reas**        |
 | Davide Trovato           | Fanni Felfoldi         |
 | Gabriele Bilello         | Gabriele Nicolo' Costa |
 | Luca Reina               | Paolo Tabacco          |
