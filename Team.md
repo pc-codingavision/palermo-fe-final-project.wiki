@@ -8,8 +8,8 @@ For each group definition iteration there will be a _**Group Leader**_ with the 
 ### Group Definitions
 #### 15/10/2020
 
-_**Red Group Leader**_: Vincenzo La Mantia  
-_**Blue Group Leader**_: Ludovico Zitelli
+_**Red Group Leader**_: *Vincenzo La Mantia*    
+_**Blue Group Leader**_: *Ludovico Zitelli*
 
 | RED GROUP                | BLUE GROUP             |
 | ------------------------ | ---------------------- |
@@ -24,8 +24,8 @@ _**Blue Group Leader**_: Ludovico Zitelli
 
 #### 19/10/2020
 
-_**Red Group Leader**_: Cosimo Nigrelli
-_**Blue Group Leader**_: Giulia Reas
+_**Red Group Leader**_: *Cosimo Nigrelli*  
+_**Blue Group Leader**_: *Giulia Reas*
 
 | RED GROUP                | BLUE GROUP             |
 | ------------------------ | ---------------------- |
