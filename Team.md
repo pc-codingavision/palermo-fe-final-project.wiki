@@ -22,10 +22,10 @@ _**Blue Group Leader**_: Ludovico Zitelli
 | Matteo Oliva             |                        |
 ---
 
-#### 15/10/2020
+#### 19/10/2020
 
-_**Red Group Leader**_: Vincenzo La Mantia  
-_**Blue Group Leader**_: Ludovico Zitelli
+_**Red Group Leader**_: Cosimo Nigrelli
+_**Blue Group Leader**_: Giulia Reas
 
 | RED GROUP                | BLUE GROUP             |
 | ------------------------ | ---------------------- |
