@@ -21,3 +21,19 @@ _**Blue Group Leader**_: Ludovico Zitelli
 | Luca Reina               | Paolo Tabacco          |
 | Matteo Oliva             |                        |
 ---
+
+#### 15/10/2020
+
+_**Red Group Leader**_: Vincenzo La Mantia  
+_**Blue Group Leader**_: Ludovico Zitelli
+
+| RED GROUP                | BLUE GROUP             |
+| ------------------------ | ---------------------- |
+| Vincenzo La Mantia       | Ludovico Zitelli       |
+| Cosimo Nigrelli          | Stefano Rizzo          |
+| Carmelo Bastillo         | Giulia Reas            |
+| Davide Trovato           | Fanni Felfoldi         |
+| Gabriele Bilello         | Gabriele Nicolo' Costa |
+| Luca Reina               | Paolo Tabacco          |
+| Matteo Oliva             |                        |
+---
