@@ -3,7 +3,7 @@
     Interface IAddress:
 
       *  line1: Street, house, number
-      *  line2?: string
+      *  line2: optional
       *  city: 
       *  postalCode: number | string
       *  country: 
@@ -44,16 +44,16 @@
     *  address: IAddres - address of the property
     *  propertyName 
     *  landlordName: ILandlordName - name of the landlord
-    *  category: Category
+    *  category: Type of the accomodation
     *  rooms: number of rooms inside the property
     *  beds: number of beds inside of the room
     *  mq: mq of the room
     *  description
     *  facilities: IFacilities
     *  toilet: where is the toilet
-    *  numberOfToilet: number
-    *  imagePath:
+    *  numberOfToilet: Number of bathrooms in the apartment 
+    *  imagePath
     *  availability: Landlord can decide to open or close the availability
-    *  review: string
-    *  vote: number
+    *  review
+    *  vote
 
