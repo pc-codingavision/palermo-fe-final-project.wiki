@@ -1,12 +1,12 @@
 # Reservation model
 
-  * **orderId**: ID numerico della prenotazione.
-  * **tenantName**: Nome del tenant.
-  * **tenantSurname**: Cognome del tenant.
-  * **tenantEmail**: E-mail del tenant.
-  * **tenantPhone**: Numero cellulare del tenant.
-  * **guestNumber**: Numero di ospiti all'interno della guest house.
-  * **checkIn**: Data in cui è previsto il check-in alla guest house.
-  * **checkOut**: Data in cui è previsto il check-out dalla guest house.
-  * **specialRequest**: Richiesta speciale per l'host.
+  * **orderId**: Order ID of the reservation
+  * **tenantName**: Tenant's name
+  * **tenantSurname**: Tenant's surname
+  * **tenantEmail**: Tenant's e-mail
+  * **tenantPhone**: Tenant's phone number
+  * **guestNumber**: Number of guest for the property
+  * **checkIn**: Date of arrival
+  * **checkOut**: Date of departure
+  * **specialRequest**: Any special request by the tenant for the landlord
 
