@@ -1,6 +1,6 @@
 # Reservation model
 
-  * **orderId**: Order ID of the reservation
+  * **reservationId**: Reservation's ID
   * **tenantName**: Tenant's full name based on the "ITenantName" interface
   * **tenantEmail**: Tenant's e-mail
   * **tenantPhone**: Tenant's phone number
