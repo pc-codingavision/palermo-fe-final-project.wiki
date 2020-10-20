@@ -7,7 +7,7 @@
   * **guestNumber**: Number of guest for the property
   * **checkIn**: Date of arrival
   * **checkOut**: Date of departure
-  * **specialRequest**: Any special request by the tenant for the landlord
+  * **specialRequest**: Any special request by the tenant for the landlord (optional)
 
 ### ITenantName
  * **name**: Tenant's name
