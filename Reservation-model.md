@@ -9,7 +9,7 @@
   * **checkOut**: Date of departure
   * **specialRequest**: Any special request by the tenant for the landlord
 
-## ITenantName
- * **Name**: Tenant's name
- * **Middle**: Tenant's middle name (optional)
- * **Surname**: Tenant's surname
+### ITenantName
+ * **name**: Tenant's name
+ * **middle**: Tenant's middle name (optional)
+ * **surname**: Tenant's surname
