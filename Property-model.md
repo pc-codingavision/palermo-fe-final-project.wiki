@@ -33,6 +33,10 @@
      *  outside = the toilet is outside from the room,
      *  shared = the toilet is shared with other guests,
 
+   Enum Category:
+
+     *   SINGLEROOM,
+     *   APARTMENT,
 
   Interface IProperty:
  
@@ -40,12 +44,16 @@
     *  address: IAddres - address of the property
     *  propertyName 
     *  landlordName: ILandlordName - name of the landlord
+    *  category: Category
     *  rooms: number of rooms inside the property
     *  beds: number of beds inside of the room
     *  mq: mq of the room
     *  description
     *  facilities: IFacilities
     *  toilet: where is the toilet
+    *  numberOfToilet: number
     *  imagePath:
     *  availability: Landlord can decide to open or close the availability
+    *  review: string
+    *  vote: number
 
