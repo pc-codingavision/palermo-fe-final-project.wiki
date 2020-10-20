@@ -1,6 +1,6 @@
 # Reservation model
 
-  * **id**: ID numerico della prenotazione.
+  * **orderId**: ID numerico della prenotazione.
   * **tenantName**: Nome del tenant.
   * **tenantSurname**: Cognome del tenant.
   * **tenantEmail**: E-mail del tenant.
