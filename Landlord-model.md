@@ -1,1 +1,12 @@
-Landlord model
+## Class Landlord:
+- id: Landlord's id,
+- name: Complex Object with Firstname, Middlename(optional) and Surname,
+- phone: Landlord's Phone Number,
+- mail: Landlord's Email,
+- picture: Pic's profile path,
+- username: Landlord's Username,
+- password: Landlord's Password,
+- userStatus: Check if Landlord is enabled or not,
+- dateOfBirth: Landlord date of birth,
+- properties: List of Landlord properties,
+- address?: Landlord's Address
