@@ -1,1 +1,12 @@
-Tenant model
+## Class Tenant:
+- id: Tenant's id,
+- name: Complex Object with Firstname, Middlename(optional) and Surname,
+- phone: Tenant's Phone Number,
+- mail: Tenant's Email,
+- picture: Pic's profile path,
+- username: Tenant's Username,
+- password: Tenant's Password,
+- userStatus: Check if Tenant is enabled or not,
+- dateOfBirth: Tenant's date of birth,
+- reservation: List of Tenant Reservations,
+- address?: Tenant's Address
