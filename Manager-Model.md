@@ -1,1 +1,11 @@
-Manager model
+## Class Manager:
+- id: Manager's id,
+- name: Complex Object with Firstname, Middlename(optional) and Surname,
+- phone: Manager's Phone Number,
+- mail: Manager's Email,
+- picture: Pic's profile path,
+- username: Manager's Username,
+- password: Manager's Password,
+- userStatus: Check if Manager is enabled or not,
+- dateOfBirth: Manager's date of birth,
+- address?: Manager's Address
