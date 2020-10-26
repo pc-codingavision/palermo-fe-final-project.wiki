@@ -4,10 +4,10 @@
 - [Team](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Team)
 
 ## Application
-- [Landing Page](./advertisement/advertisement-list.md)
-- [Manager](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Manager-Landlord)
+- [Landing Page](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/advertisement-list.md)
+- Manager
   - Landlord
-    - [List](manager-landlord-list.md)
+    - [List](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-landlord-list.md)
     - New
     - Edit
   - Tenant
@@ -32,7 +32,7 @@
     - View
     - Edit
 - Advertisement
-  - [List](advertisement-list.md)
+  - [List](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/advertisement-list.md)
   - Details
 - [Models]()
   - Manager
