@@ -4,46 +4,45 @@
 - [Team](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Team)
 
 ## Application
-- [Landing Page](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Landing-Page)
+- [Landing Page](./advertisement/advertisement-list.md)
 - [Manager](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Manager-Landlord)
-  - [Landlord]()
-    - [List]()
-    - [New]()
-    - [View]()
-    - [Edit]()
-  - [Tenant]()
-    - [List]()
-    - [View]()
-    - [Edit]()
-  - [Reservation]()
-    - [List]()
-    - [Details]()
-- [Landlord]()
-  - [Profile]()
-    - [View]()
-    - [Edit]()
-  - [Real Estate]()
-    - [List]()
-    - [New]()
-    - [Edit]()
-- [Tenant]()
-  - [Reservation]()
-    - [List]()
-  - [Profile]()
-    - [View]()
-    - [Edit]()
-- [Advertisement]()
-  - [List]()
-  - [Details]()
+  - Landlord
+    - [ ] [List](./advertisement/advertisement-list.md)
+    - [ ] New
+    - [ ] Edit
+  - Tenant
+    - List
+    - View
+    - Edit
+  - Reservation
+    - List
+    - Details
+- Landlord
+  - Profile
+    - View
+    - Edit
+  - Real Estate
+    - List
+    - New
+    - Edit
+- Tenant
+  - Reservation
+    - List
+  - Profile
+    - View
+    - Edit
+- Advertisement
+  - [List](./advertisement/advertisement-list.md)
+  - Details
 - [Models]()
-  - [Manager](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Manager-Model)
-  - [Landlord](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Landlord-model)
-  - [Tenant](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Tenant-model)
-  - [Reservation](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Reservation-model)
-  - [Advertisement](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Advertisement-model)
-  - [Property](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Property-model)
+  - Manager
+  - Landlord
+  - Tenant
+  - Reservation
+  - Advertisement
+  - Property
 - Brainstorming functionality
-  - [Manager](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Brainstorming---Manager-functionality)
-  - [Landlord](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Brainstorming-Landlord-functionality)
-  - [Tenant](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Braingstorming-Tenant-functionality)
-  - [Advertisement](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Brainstorming-Advertisement-functionality)
+  - Manager
+  - Landlord
+  - Tenant
+  - Advertisement
