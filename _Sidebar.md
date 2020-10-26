@@ -7,9 +7,9 @@
 - [Landing Page](./advertisement/advertisement-list.md)
 - [Manager](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Manager-Landlord)
   - Landlord
-    - [ ] [List](./advertisement/advertisement-list.md)
-    - [ ] New
-    - [ ] Edit
+    - [List](manager-landlord-list.md)
+    - New
+    - Edit
   - Tenant
     - List
     - View
@@ -32,7 +32,7 @@
     - View
     - Edit
 - Advertisement
-  - [List](./advertisement/advertisement-list.md)
+  - [List](advertisement-list.md)
   - Details
 - [Models]()
   - Manager

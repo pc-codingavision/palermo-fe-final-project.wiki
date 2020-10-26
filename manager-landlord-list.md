@@ -12,10 +12,10 @@ Implement a multi-tab component with the following three sections:
 
 The Landlord tab will be comprised from a search area and a table with some of the landlord details.
 
-![](../../images/Manager_-_Landlord_List.png)
+![](https://github.com/pc-codingavision/palermo-fe-final-project/blob/develop/wiki/images/manager-landlord-list.png?raw=true)
 
 ### Expandable table row
 
 As soon as a table row gets clicked, it should expand to show the landlord details.
 
-![](../../images/Manager_-_Landlord_List_Expanded.png)
+![](https://github.com/pc-codingavision/palermo-fe-final-project/blob/develop/wiki/images/manager-landlord-list-expanded.png?raw=true)
