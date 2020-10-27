@@ -8,5 +8,4 @@
 - password: Tenant's Password,
 - userStatus: Check if Tenant is enabled or not,
 - dateOfBirth: Tenant's date of birth,
-- reservation: List of Tenant Reservations,
 - address?: Tenant's Address
