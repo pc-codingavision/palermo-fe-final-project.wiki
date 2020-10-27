@@ -36,6 +36,3 @@ As soon as a table row gets clicked, it should expand to show the landlord detai
 #### Expanded view for the landlord deletion
 ![](https://github.com/pc-codingavision/palermo-fe-final-project/blob/develop/wiki/images/manager/manager-delete-landlord.png)  
 ---
-
-#### View for the edit landlord
-![](https://github.com/pc-codingavision/palermo-fe-final-project/blob/develop/wiki/images/manager/manager-edit-landlord.png)
