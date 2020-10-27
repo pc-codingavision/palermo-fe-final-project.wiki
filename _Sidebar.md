@@ -4,7 +4,6 @@
 - [Team](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/Team)
 
 ## Application
-- [Landing Page](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/advertisement-list)
 - Manager
   - Landlord
     - [List](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-landlord-list)
