@@ -9,7 +9,7 @@
   - Landlord
     - [List](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-landlord-list)
     - New
-    - Edit
+    - [Edit](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-landlord-edit)
   - Tenant
     - List
     - View
