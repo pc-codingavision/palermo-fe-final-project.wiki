@@ -52,3 +52,18 @@ _**Blue Group Leader**_: *Stefano Rizzo*
 | **Gabriele Bilello**     | Gabriele Nicolo' Costa |
 | Matteo Oliva             | Paolo Tabacco          |
 ---
+
+#### 29/10/2020
+
+_**Red Group Leader**_: *Gabriele Bilello*  
+_**Blue Group Leader**_: *Stefano Rizzo*
+
+| RED GROUP                | BLUE GROUP             |
+| ------------------------ | ---------------------- |
+| Vincenzo La Mantia       | Ludovico Zitelli       |
+| Cosimo Nigrelli          | **Stefano Rizzo**      |
+| Carmelo Bastillo         | Giulia Reas            |
+| Davide Trovato           | Fanni Felfoldi         |
+| **Gabriele Bilello**     | Gabriele Nicolo' Costa |
+| Matteo Oliva             | Paolo Tabacco          |
+---
