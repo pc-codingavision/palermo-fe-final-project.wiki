@@ -13,7 +13,7 @@ _**Blue Group Leader**_: *Ludovico Zitelli*
 
 | RED GROUP                | BLUE GROUP             |
 | ------------------------ | ---------------------- |
-| ***Vincenzo La Mantia*** | ***Ludovico Zitelli*** |
+| ~~***Vincenzo La Mantia***~~ | ~~***Ludovico Zitelli***~~ |
 | Cosimo Nigrelli          | Stefano Rizzo          |
 | Carmelo Bastillo         | Giulia Reas            |
 | Davide Trovato           | Fanni Felfoldi         |
@@ -29,9 +29,9 @@ _**Blue Group Leader**_: *Giulia Reas*
 
 | RED GROUP                | BLUE GROUP             |
 | ------------------------ | ---------------------- |
-| Vincenzo La Mantia       | Ludovico Zitelli       |
-| **Cosimo Nigrelli**      | Stefano Rizzo          |
-| Carmelo Bastillo         | **Giulia Reas**        |
+| ~~Vincenzo La Mantia~~       | ~~Ludovico Zitelli~~       |
+| ~~**Cosimo Nigrelli**~~      | Stefano Rizzo          |
+| Carmelo Bastillo         | ~~**Giulia Reas**~~        |
 | Davide Trovato           | Fanni Felfoldi         |
 | Gabriele Bilello         | Gabriele Nicolo' Costa |
 | Luca Reina               | Paolo Tabacco          |
@@ -45,11 +45,11 @@ _**Blue Group Leader**_: *Stefano Rizzo*
 
 | RED GROUP                | BLUE GROUP             |
 | ------------------------ | ---------------------- |
-| Vincenzo La Mantia       | Ludovico Zitelli       |
-| Cosimo Nigrelli          | **Stefano Rizzo**      |
-| Carmelo Bastillo         | Giulia Reas            |
+| ~~Vincenzo La Mantia~~       | ~~Ludovico Zitelli~~       |
+| ~~Cosimo Nigrelli~~          | ~~**Stefano Rizzo**~~      |
+| Carmelo Bastillo         | ~~Giulia Reas~~            |
 | Davide Trovato           | Fanni Felfoldi         |
-| **Gabriele Bilello**     | Gabriele Nicolo' Costa |
+| ~~**Gabriele Bilello**~~     | Gabriele Nicolo' Costa |
 | Matteo Oliva             | Paolo Tabacco          |
 ---
 
@@ -60,10 +60,25 @@ _**Blue Group Leader**_: *Stefano Rizzo*
 
 | RED GROUP                | BLUE GROUP             |
 | ------------------------ | ---------------------- |
-| Vincenzo La Mantia       | Ludovico Zitelli       |
-| Cosimo Nigrelli          | **Stefano Rizzo**      |
-| Carmelo Bastillo         | Giulia Reas            |
+| ~~Vincenzo La Mantia~~       | ~~Ludovico Zitelli~~       |
+| ~~Cosimo Nigrelli~~          | ~~**Stefano Rizzo**~~      |
+| Carmelo Bastillo         | ~~Giulia Reas~~            |
 | Davide Trovato           | Fanni Felfoldi         |
-| **Gabriele Bilello**     | Gabriele Nicolo' Costa |
+| ~~**Gabriele Bilello**~~     | Gabriele Nicolo' Costa |
 | Matteo Oliva             | Paolo Tabacco          |
+---
+
+#### 02/11/2020
+
+_**Red Group Leader**_: *Matteo Oliva*  
+_**Blue Group Leader**_: *Fanni Felfoldi*
+
+| RED GROUP                | BLUE GROUP             |
+| ------------------------ | ---------------------- |
+| ~~Vincenzo La Mantia~~       | ~~Ludovico Zitelli~~       |
+| ~~Cosimo Nigrelli~~          | ~~**Stefano Rizzo**~~      |
+| Carmelo Bastillo         | ~~Giulia Reas~~            |
+| Davide Trovato           | **Fanni Felfoldi**         |
+| ~~**Gabriele Bilello**~~     | Gabriele Nicolo' Costa |
+| **Matteo Oliva**             | Paolo Tabacco          |
 ---
