@@ -70,15 +70,28 @@ _**Blue Group Leader**_: *Stefano Rizzo*
 
 #### 02/11/2020
 
-_**Red Group Leader**_: *Matteo Oliva*  
+_**Red Group Leader**_: *Carmelo Bastillo*  
 _**Blue Group Leader**_: *Fanni Felfoldi*
 
-| RED GROUP                | BLUE GROUP             |
-| ------------------------ | ---------------------- |
+| RED GROUP                    | BLUE GROUP             |
+| ---------------------------- | ---------------------- |
 | ~~Vincenzo La Mantia~~       | ~~Ludovico Zitelli~~       |
 | ~~Cosimo Nigrelli~~          | ~~**Stefano Rizzo**~~      |
-| Carmelo Bastillo         | ~~Giulia Reas~~            |
-| Davide Trovato           | **Fanni Felfoldi**         |
+| **Carmelo Bastillo**         | ~~Giulia Reas~~            |
+| Davide Trovato               | **Fanni Felfoldi**         |
 | ~~**Gabriele Bilello**~~     | Gabriele Nicolo' Costa |
-| **Matteo Oliva**             | Paolo Tabacco          |
+| Matteo Oliva                 | Paolo Tabacco          |
 ---
+#### 09/11/2020
+
+_**Red Group Leader**_: *Matteo Oliva*  
+_**Blue Group Leader**_: *Paolo Tabacco*
+
+| RED GROUP                    | BLUE GROUP             |
+| ---------------------------- | ---------------------- |
+| ~~Vincenzo La Mantia~~       | ~~Ludovico Zitelli~~   |
+| ~~Cosimo Nigrelli~~          | ~~**Stefano Rizzo**~~  |
+| ~~Carmelo Bastillo~~         | ~~Giulia Reas~~        |
+| Davide Trovato               | ~~Fanni Felfoldi~~     |
+| ~~**Gabriele Bilello**~~     | Gabriele Nicolo' Costa |
+| **Matteo Oliva**             | **Paolo Tabacco**      |
