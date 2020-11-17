@@ -95,3 +95,23 @@ _**Blue Group Leader**_: *Paolo Tabacco*
 | Davide Trovato               | ~~Fanni Felfoldi~~     |
 | ~~**Gabriele Bilello**~~     | Gabriele Nicolo' Costa |
 | **Matteo Oliva**             | **Paolo Tabacco**      |
+---
+
+#### 16/11/2020
+
+Switch to a single group wit no group leader(s)
+
+| ANGULAR GROUP                | 
+| ---------------------------- | 
+| Vincenzo La Mantia           | 
+| Cosimo Nigrelli              |
+| Carmelo Bastillo             |
+| Davide Trovato               |
+| Gabriele Bilello             |
+| Ludovico Zitelli             |
+| Stefano Rizzo                |
+| Giulia Reas                  |
+| Fanni Felfoldi               |
+| Gabriele Nicolo' Costa       |
+| Paolo Tabacco                |
+| Matteo Oliva                 |
