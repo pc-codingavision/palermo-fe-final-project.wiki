@@ -7,12 +7,11 @@
 - Manager
   - Landlord
     - [List](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-landlord-list)
-    - New
-    - [Edit](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-landlord-edit)
+    - [New/Edit](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-landlord-edit)
   - Tenant
-    - List
-    - View
-    - Edit
+    - [List](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-tenant#manager-tenant-list-no-selection)
+    - [View](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-tenant#managertenant-list-with-selection)
+    - [Edit](https://github.com/pc-codingavision/palermo-fe-final-project/wiki/manager-tenant#managertenant-edit)
   - Reservation
     - List
     - Details
